@@ -3,9 +3,9 @@
 * Pull and Run Jenkins Docker Image
 * Command :   _**docker run -d -p 49001:8080 -v $PWD/jenkins:/var/jenkins_home:z -t jenkins/jenkins**_
 
-#### Run  Command to see Jenkins startup logs: 
+##### Run  Command to see Jenkins startup logs: 
 * $ docker **logs container id**
-* logs will show password to unlock Jenkins
+    - logs will show password to unlock Jenkins
 
 ##### Sample Snippet of Jenkins Startup Logs
 ```
