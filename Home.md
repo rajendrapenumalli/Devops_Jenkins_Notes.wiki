@@ -104,3 +104,7 @@ $ ant
 
 $ curl http://localhost:8080/rest/hello/andy
 * Hello, andy
+
+
+#### Reference
+* https://www.artificialworlds.net/blog/category/rest/
