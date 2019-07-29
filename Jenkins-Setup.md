@@ -15,3 +15,7 @@ Please use the following password to proceed to installation:
 cc2565689c0f464d8c0fb09cf6926301
 This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 ```
+
+
+#### References:
+* https://support.cloudbees.com/hc/en-us/articles/209715698-How-to-add-Java-arguments-to-Jenkins-
