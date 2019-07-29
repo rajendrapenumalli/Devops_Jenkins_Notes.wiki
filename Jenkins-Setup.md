@@ -23,3 +23,4 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 * https://support.cloudbees.com/hc/en-us/articles/204626754-Add-Command-Line-Jenkins-Parameter-arguments-to-Tomcat
 * https://wiki.jenkins.io/display/JENKINS/Administering+Jenkins
 * https://www.blazemeter.com/blog/how-to-install-jenkins-on-the-apache-tomcat-server/
+* https://support.cloudbees.com/hc/en-us/articles/204947684-How-can-I-Run-A-Sonar-Analysis-Without-Maven-
