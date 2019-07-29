@@ -21,3 +21,4 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 * https://support.cloudbees.com/hc/en-us/articles/209715698-How-to-add-Java-arguments-to-Jenkins-
 * https://wiki.jenkins.io/display/JENKINS/Starting+and+Accessing+Jenkins
 * https://support.cloudbees.com/hc/en-us/articles/204626754-Add-Command-Line-Jenkins-Parameter-arguments-to-Tomcat
+* https://wiki.jenkins.io/display/JENKINS/Administering+Jenkins
