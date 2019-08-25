@@ -1,1 +1,1 @@
-Jenkins_Jmter_Integration
+Jenkins_JMeter_Integration
