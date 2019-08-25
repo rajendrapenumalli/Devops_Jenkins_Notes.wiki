@@ -21,12 +21,17 @@
     * Click "Add webhooks."
     * Write the Payload URL as 'https://228b9f82.ngrok.io/github-webhook/'
 
+### Steps on Jenkins 
+* **Configure Jenkins Settings** – Build jobs automatically whenever a Push event is performed of Github Repository
+    * Navigate to Manage Jenkins -> Configure System
+    * Scroll down and you will find the GitHub Pull Requests checkbox. 
+    * In the Published Jenkins URL, add the repository link: 
+      https://github.com/rajendrapenumalli/SampleSonarQubeProject
+    * Click on "Save."
 
-
-
-
-* **Configure Jenkins job** – Build jobs automatically whenever a Push event is performed of Github Repository
-
+* **Configure Jenkins pipeline job** :
+* Go to the Jenkins pipeline and select "GitHub hook trigger for GITScm polling."
+*  With this webhook to jenkinsfile job and for every a developer commit to GitHub, new build will be triggered.
 
 #### References:
 * https://www.twilio.com/blog/2014/03/configure-windows-for-local-webhook-testing-using-ngrok.html
