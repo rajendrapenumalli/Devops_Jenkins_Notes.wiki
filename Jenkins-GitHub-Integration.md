@@ -30,8 +30,8 @@
     * Click on "Save."
 
 * **Configure Jenkins pipeline job** :
-* Go to the Jenkins pipeline and select "GitHub hook trigger for GITScm polling."
-*  With this webhook to jenkinsfile job and for every a developer commit to GitHub, new build will be triggered.
+   * Go to the Jenkins pipeline and select "GitHub hook trigger for GITScm polling."
+   *  With this webhook to jenkinsfile job and for every a developer commit to GitHub, new build will be triggered.
 
 #### References:
 * https://www.twilio.com/blog/2014/03/configure-windows-for-local-webhook-testing-using-ngrok.html
