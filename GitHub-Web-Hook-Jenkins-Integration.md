@@ -36,3 +36,4 @@
 #### References:
 * https://www.twilio.com/blog/2014/03/configure-windows-for-local-webhook-testing-using-ngrok.html
 * https://dzone.com/articles/adding-a-github-webhook-in-your-jenkins-pipeline
+* https://www.bogotobogo.com/DevOps/Jenkins/Jenkins_on_EC2_4_GitHubHook_Notification_to_Jenkins_Server.php
