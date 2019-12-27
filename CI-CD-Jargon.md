@@ -12,6 +12,7 @@
 ***
 1. CI - Integration Process is automated
 1. CD - Delivery Process is automated
+1. CD - Deployment Process is automated
 
 
 
