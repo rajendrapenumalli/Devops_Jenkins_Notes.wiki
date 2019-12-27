@@ -4,5 +4,14 @@
 * build server
 * SCM
 * vcs
-* 
+* CI
+* CD
+* Early in Process
+* Immediate Feedback
+
+***
+1. CI - Integration Process is automated
+1. CD - Delivery Process is automated
+
+
 
